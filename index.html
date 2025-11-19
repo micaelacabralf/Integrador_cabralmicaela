@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+        <!-- CDN de Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+</head>
+<body>
+    <header>
+      <nav class="navbar navbar-expand-md navbar-dark estilo-nav">
+        <div class="container">
+          <a class="navbar-brand text-uppercase fw-bold text-white" href="#">Micaela Cabral</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#MenuPrincipal">
+          <span class="navbar-toggler-icon "></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="MenuPrincipal">
+          <ul class="navbar-nav gap-3 ">
+            <li class="nav-item">
+              <a class="nav-link text-white text-uppercase fw-semibold" href="#portfolio">Portfolio</a>
+             </li>
+              <li class="nav-item">
+                <a class="nav-link text-white text-uppercase fw-semibold" href="#sobremi">Sobre mí</a>
+            </li>
+             <li class="nav-item">
+              <a class="nav-link text-white text-uppercase fw-semibold" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </nav>  
+    </header>
+    <main>
+      <!--SECCION PRINCIPAL-->
+      <section class="principal d-flex align-items-center bg-secondary p-3" id="Portfolio">
+         <div class="container text-center">
+        <img src="./img/perfil.png" class="perfil mb-4 rounded-circle" alt="Foto de perfil">
+        <h1 class="text-uppercase fw-bold text-white mb-2">Micaela Cabral</h1>
+        <div class="estrella text-center d-flex align-items-center justify-content-center gap-3">
+                    <div class="line"></div>
+                    <div class=" fs-4 mb-2">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <div class="line"></div>
+        </div>
+        <p class="text-white-50 mb-0 fw-semibold">Estudiante · Autodidacta · Detallista</p> 
+      </div>
+      </section>
+      <!--SECCION CATALOGO -->          
+<section class="Catalogo">
+  <div class="container">
+     <h2 class="text-center text-uppercase mt-4 p-3 fw-bold">Portfolio</h2>
+      <div class="estrella-dark text-center d-flex align-items-center justify-content-center gap-3">
+                    <div class="line-dark"></div>
+                    <div class=" fs-4 mb-2">
+                        <i class="fa-solid fa-star estrella-dark"></i>
+                    </div>
+                    <div class="line-dark"></div>
+        </div>
+    <article class="tarjetas container d-flex gap-3">
+     <div class="row gap-3 justify-content-center"> 
+  <!--Carta LEMON PIE-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalLemon">
+  <img src="./img/lemon-pie.jpeg" class="card-img-top mx-auto mt-3" alt="Lemon Pie">
+  <div class="card-body">
+    <h3 class="card-title">Lemon Pie</h3>
+  </div>
+</div>
+
+<!--Carta BATMAN-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalBatman">
+  <img src="./img/CVBatman.png" class="card-img-top mx-auto mt-3" alt="Batman">
+  <div class="card-body">
+    <h3 class="card-title">CV Batman</h3>
+  </div>
+</div>
+
+<!--Carta SUPER-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalSuper">
+  <img src="./img/super.png" class="card-img-top mx-auto mt-3" alt="Super">
+  <div class="card-body">
+    <h3 class="card-title">Súpers</h3>
+  </div>
+</div>
+
+<!--Carta PET SHOP-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalPetshop">
+  <img src="./img/petshop.jpeg" class="card-img-top mx-auto mt-3" alt="Pet Shop">
+  <div class="card-body">
+    <h3 class="card-title">Pet Shop</h3>
+  </div>
+</div>
+
+<!--Carta PIZZERIA-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalPizzeria">
+  <img src="./img/piza.jpeg" class="card-img-top mx-auto mt-3" alt="Pizzería">
+  <div class="card-body">
+    <h3 class="card-title">Pizzería</h3>
+  </div>
+</div>
+
+<!--Carta GAMESHOP-->
+<div class="card card-hover mb-3 text-center col-10 col-md-4 m-3"
+     style="width: 18rem;"
+     data-bs-toggle="modal" data-bs-target="#modalGameshop">
+  <img src="./img/gameshop.jpeg" class="card-img-top mx-auto mt-3" alt="Game Shop">
+  <div class="card-body">
+    <h3 class="card-title">Game Shop</h3>
+  </div>
+</div>
+
+</div>  
+    <!-- MODAL -->
+     <!--LEMON PIE-->
+      <div class="modal fade" id="modalLemon" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">Lemon Pie</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/lemon-pie.jpeg" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          Receta de Lemon Pie.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/C5s-Lemon-Pie" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+<!--BATMAN-->
+<div class="modal fade" id="modalBatman" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">CV Batman</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/CVBatman.png" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          CV sobre mí.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/C8s_CV" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+<!--SUPER-->
+<div class="modal fade" id="modalSuper" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">Súpers</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/super.png" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          Cartas de Superheroes.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/C17s-heroescards" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--PETSHOP-->
+<div class="modal fade" id="modalPetshop" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">Pet Shop</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/petshop.jpeg" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          Tienda para mascotas.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/C15s-Petshop" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--PIZZERIA-->
+<div class="modal fade" id="modalPizzeria" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">Pizzería</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/piza.jpeg" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          Pagina de una pizzería.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/C11s_Pizza" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--GAMESHOP-->
+<div class="modal fade" id="modalGameshop" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 p-4">
+      <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal"></button>
+
+      <div class="modal-body text-center">
+
+        <h2 class="fw-bold text-uppercase mb-3">Game Shop</h2>
+
+        <div class="d-flex justify-content-center align-items-center mb-4">
+          <div class="line-dark"></div>
+          <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+          <div class="line-dark"></div>
+        </div>
+
+        <img src="./img/gameshop.jpeg" class="img-fluid mb-4">
+
+        <p class="text-muted mb-4">
+          Tienda de juegos.
+        </p>
+
+        <a href="https://micaelacabralf.github.io/gameshop/" class="btn btn-outline-secondary px-4" target="_blank">Visitar Sitio</a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    </article>
+    </div>
+</section>
+<!--SECCION SOBRE MI-->
+<section class="container-sobremi py-5 bg-light">
+    <div class="container text-center">
+      <h1 class="fw-bold text-uppercase mb-3 text-dark">Sobre mi</h1>
+    </div>
+     <div class="d-flex justify-content-center align-items-center mb-4">
+    <div class="line-dark"></div>
+    <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+    <div class="line-dark"></div>
+  </div>
+      <div class="row justify-content-center mb-4 px-3-md-0 align-items-center">
+        <div class="col-md-5 text-start mb-3-md-0 fw-bold text-dark d-flex align-items-center">
+          Hola! Mi nombre es Micaela. Estoy estudiando la carrera "Tecnicatura en Informática de Gestión.  Soy responsable y me gusta aprender por mi mísma.
+        </div>
+        <div class="col-md-5 text-start fw-bold text-dark d-flex align-items-center">Me considero tranquila, y me gusta mucho aprender acerca de temas nuevos. Este año estuve maquetando en HTML,CSS y Bootstrap.</div>
+      </div>
+      <div class="text-center mt-3">
+        <a href="#" class= "btn btn-outline-dark px-4">
+          <i class="fa-solid fa-download me-2 align-items-center justify-content-center text-dark"></i>Descargar CV
+        </a>
+      </div>
+</section>
+<!--SECCION CONTACTAME-->
+<section id="contacto" class="py-5">
+
+  <!-- TÍTULO -->
+  <h2 class="text-center text-uppercase fw-bold mb-3">Contactame</h2>
+
+  <!-- DIVISOR CON ESTRELLA -->
+  <div class="d-flex justify-content-center align-items-center mb-4">
+    <div class="line-dark"></div>
+    <i class="fa-solid fa-star mx-3 estrella-dark"></i>
+    <div class="line-dark"></div>
+  </div>
+
+  <!-- FORMULARIO -->
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-5">
+
+        <form>
+
+          <div class="mb-3">
+            <label class="form-label small">Nombre Completo</label>
+            <input type="text" class="form-control border-0 border-bottom rounded-0 shadow-none">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small">Email</label>
+            <input type="email" class="form-control border-0 border-bottom rounded-0 shadow-none">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small">Número de Teléfono</label>
+            <input type="tel" class="form-control border-0 border-bottom rounded-0 shadow-none">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label small">Mensaje</label>
+            <textarea rows="2" class="form-control border-0 border-bottom rounded-0 shadow-none"></textarea>
+          </div>
+
+          <div class="text-start mt-3">
+            <button type="submit" class="btn btn-contacto px-4 bg-secondary text-white">Send</button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+      
+    </main>
+    <!---SECCION FOOTER-->
+    <footer class="footer-top py-5  bg-secondary">
+      <div class="container">
+        <div class="row text-center text-white justify-content-center gy-5">
+          
+          <div class="col-md-4">
+            <h5 class="text-uppercase fw-bold">Argentina</h5>
+            <p class="mb-0">Mexico 2073</p>
+            <p class="mb-0">"Santa Rosa,La Pampa 6300"</p>
+          </div>
+    
+         
+         <div class="col-md-4">
+          <h5 class="text-uppercase fw-bold">Sigamos Conectados</h5>
+         <div class="d-flex justify-content-center gap-3 mt-3" >
+          <a href="https://www.facebook.com/mikka.cabral?locale=es_LA" class="icono d-flex justify-content-center align-items-center"target="_blank">
+          <i class="fa-brands fa-facebook-f"></i>
+          </a>
+
+          <a href="https://www.instagram.com/mikka.cabralfrugone/" class="icono d-flex justify-content-center align-items-center"target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="https://www.linkedin.com/in/d%C3%A9vora-micaela-cabral-frugone/" class="icono d-flex justify-content-center align-items-center"target="_blank">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+
+          <a href="https://github.com/micaelacabralf" class="icono d-flex justify-content-center align-items-center" target="_blank">
+            <i class="fa-brands fa-github"></i>
+          </a>
+         </div>
+      </div>
+       <div class="col-md-4  text-center">
+        <h5 class="fw-bold text-uppercase">Sobre mí</h5>
+        <p class="mb-0">Soy una persona creativa y con ganas de</p>
+        <p class="mb-0">aprender. Tengo conocimientos básicos de</p>
+        <p class="mb-0">HTML, CSS y Bootstrap.De hecho el último fué el que me gustó más y quiero seguir aprendiendo.</p>
+      </div>
+
+        </div>  
+    </div>
+    </footer>
+    <!--FOOTER INF-->
+        <div class="footer-inf  text-center text-white py-2">
+          <p class="mb-0">Copyright © Mi Sitio 2025</p>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
